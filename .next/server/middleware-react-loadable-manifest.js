@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"components/sections/JoinJourneySection.tsx -> @/app/actions\":{\"id\":\"components/sections/JoinJourneySection.tsx -> @/app/actions\",\"files\":[\"static/chunks/_app-pages-browser_src_app_actions_ts.js\"]}}"
